@@ -90,7 +90,7 @@ export default function(hljs) {
     unicodeRegex: true,
     contains: [
       {
-        className: 'meta',
+        scope: 'meta.processing',
         begin: /<![a-z]/,
         end: />/,
         relevance: 10,
@@ -104,7 +104,7 @@ export default function(hljs) {
             end: /\]/,
             contains: [
               {
-                className: 'meta',
+                scope: 'meta.processing',
                 begin: /<![a-z]/,
                 end: />/,
                 contains: [
@@ -131,7 +131,7 @@ export default function(hljs) {
       XML_ENTITIES,
       // xml processing instructions
       {
-        className: 'meta',
+        scope: 'meta.processing',
         end: /\?>/,
         variants: [
           {
